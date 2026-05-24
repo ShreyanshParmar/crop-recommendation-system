@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables - NEVER upload these
+.env
+.env.local
+.env.production
+ml-backend/.env
+
+# ML Models - trained by you, don't expose
+ml-backend/models/*.pkl
+ml-backend/models/*.h5
+ml-backend/models/*.keras
+
+# Python cache
+ml-backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset - too large for GitHub
+ml-backend/data/*.csv
